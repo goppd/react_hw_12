@@ -1,0 +1,14 @@
+.App {
+  background-color: aquamarine;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  font-family: 'Arial', sans-serif;
+  flex-direction: column;
+}
+
+.App input {
+  padding: 10px 5px;
+  border: solid 2px lightslategrey;
+}
